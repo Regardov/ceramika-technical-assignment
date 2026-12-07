@@ -16,19 +16,22 @@ SQLModel описывает модели поверх SQLAlchemy. Alembic упр
 ```powershell
 py -3 -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
-$env:DATABASE_URL = 'postgresql+psycopg://ceramika:YOUR_URL_ENCODED_PASSWORD@127.0.0.1:5432/ceramika'
+if (-not (Test-Path .env)) { Copy-Item .env.example .env }
+```
+
+Откройте `.env` в корне проекта. Заполните `DATABASE_URL` с адресом базы и паролем роли. Если пароль содержит спецсимволы URL, закодируйте их, например `@` → `%40`. Примените миграции.
+
+```powershell
 .\.venv\Scripts\python.exe -m alembic upgrade head
 ```
 
-Подставьте пароль своей роли. Если пароль содержит спецсимволы URL, закодируйте их, например `@` → `%40`.
-
-Для демонстрации на пустой базе задайте общий учебный пароль длиной от 8 символов и выполните загрузчик.
+Для демонстрации на пустой базе задайте в `.env` общий учебный пароль `DEMO_PASSWORD` длиной от 8 символов и выполните загрузчик.
 
 ```powershell
-$env:DEMO_PASSWORD = 'replace-with-your-demo-password'
 .\.venv\Scripts\python.exe -m app.seed
-Remove-Item Env:DEMO_PASSWORD
 ```
+
+Переменные, заданные в текущем окружении, имеют приоритет над `.env`. В Git хранится шаблон `.env.example`. Локальный `.env` с паролями и папка `.venv` исключены через `.gitignore`.
 
 Запустите сервер.
 
