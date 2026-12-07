@@ -1,0 +1,945 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Нормативы и партии" id="page-1">
+    <mxGraphModel dx="1430" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="810" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="users" value="users" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="60" width="210" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="users.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="users">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="users.role_id" value="FK  role_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="users">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="users.department_id" value="FK  department_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="users">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="products" value="products" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="250" width="210" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="products.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="products">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="materials" value="materials" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="450" width="210" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="materials.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="materials">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="orders" value="orders" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="420" y="50" width="210" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="orders.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="orders">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="orders.product_id" value="FK  product_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="orders">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="orders.author_id" value="FK  author_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="orders">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="recipes" value="recipes" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="420" y="200" width="210" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="recipes.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="recipes">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="recipes.product_id" value="FK  product_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="recipes">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="recipes.author_id" value="FK  author_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="recipes">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="tech_cards" value="tech_cards" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="420" y="410" width="210" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="tech_cards.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="tech_cards">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="tech_cards.product_id" value="FK  product_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="tech_cards">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="raw_lots" value="raw_lots" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="420" y="590" width="210" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="raw_lots.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="raw_lots">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="raw_lots.material_id" value="FK  material_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="raw_lots">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches" value="batches" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="780" y="80" width="210" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.order_id" value="FK  order_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.mass_recipe_id" value="FK  mass_recipe_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.glaze_recipe_id" value="FK  glaze_recipe_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="90" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.card_id" value="FK  card_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="110" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe_items" value="recipe_items" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="780" y="360" width="210" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe_items.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="recipe_items">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe_items.recipe_id" value="FK  recipe_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="recipe_items">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="recipe_items.material_id" value="FK  material_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="recipe_items">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batch_raw" value="batch_raw" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="550" width="210" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="batch_raw.batch_id" value="PK / FK  batch_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batch_raw">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batch_raw.raw_lot_id" value="PK / FK  raw_lot_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batch_raw">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-orders.author_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.444444;exitPerimeter=0;entryX=0;entryY=0.888889;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="users" target="orders">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="100" />
+              <mxPoint x="390" y="100" />
+              <mxPoint x="390" y="130" />
+              <mxPoint x="400" y="130" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-batches.order_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.444444;exitPerimeter=0;entryX=0;entryY=0.461538;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="orders" target="batches">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="90" />
+              <mxPoint x="750" y="90" />
+              <mxPoint x="750" y="140" />
+              <mxPoint x="760" y="140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-recipes.product_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.800000;exitPerimeter=0;entryX=0;entryY=0.666667;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="products" target="recipes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="290" />
+              <mxPoint x="390" y="290" />
+              <mxPoint x="390" y="260" />
+              <mxPoint x="400" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-batches.glaze_recipe_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.444444;exitPerimeter=0;entryX=0;entryY=0.769231;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="recipes" target="batches">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="240" />
+              <mxPoint x="750" y="240" />
+              <mxPoint x="750" y="180" />
+              <mxPoint x="760" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-batches.mass_recipe_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.444444;exitPerimeter=0;entryX=0;entryY=0.615385;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="recipes" target="batches">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="240" />
+              <mxPoint x="650" y="160" />
+              <mxPoint x="760" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-raw_lots.material_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.800000;exitPerimeter=0;entryX=0;entryY=0.857143;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="materials" target="raw_lots">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="490" />
+              <mxPoint x="390" y="490" />
+              <mxPoint x="390" y="650" />
+              <mxPoint x="400" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-recipes.author_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.444444;exitPerimeter=0;entryX=0;entryY=0.888889;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="users" target="recipes">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="100" />
+              <mxPoint x="290" y="280" />
+              <mxPoint x="400" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-recipe_items.recipe_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.444444;exitPerimeter=0;entryX=0;entryY=0.666667;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="recipes" target="recipe_items">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="240" />
+              <mxPoint x="650" y="420" />
+              <mxPoint x="760" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-tech_cards.product_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.800000;exitPerimeter=0;entryX=0;entryY=0.857143;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="products" target="tech_cards">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="290" />
+              <mxPoint x="290" y="470" />
+              <mxPoint x="400" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-orders.product_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.800000;exitPerimeter=0;entryX=0;entryY=0.666667;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="products" target="orders">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="290" />
+              <mxPoint x="290" y="280" />
+              <mxPoint x="280" y="280" />
+              <mxPoint x="280" y="110" />
+              <mxPoint x="400" y="110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-batches.card_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.571429;exitPerimeter=0;entryX=0;entryY=0.923077;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="tech_cards" target="batches">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="450" />
+              <mxPoint x="740" y="450" />
+              <mxPoint x="740" y="200" />
+              <mxPoint x="760" y="200" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-batch_raw.raw_lot_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.571429;exitPerimeter=0;entryX=0;entryY=0.857143;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="raw_lots" target="batch_raw">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="630" />
+              <mxPoint x="1110" y="630" />
+              <mxPoint x="1110" y="610" />
+              <mxPoint x="1120" y="610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-recipe_items.material_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.800000;exitPerimeter=0;entryX=0;entryY=0.888889;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="materials" target="recipe_items">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="490" />
+              <mxPoint x="290" y="500" />
+              <mxPoint x="750" y="500" />
+              <mxPoint x="750" y="440" />
+              <mxPoint x="760" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-batch_raw.batch_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.307692;exitPerimeter=0;entryX=0;entryY=0.571429;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="batches" target="batch_raw">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1010" y="120" />
+              <mxPoint x="1110" y="120" />
+              <mxPoint x="1110" y="590" />
+              <mxPoint x="1120" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Цех и телеметрия" id="page-2">
+    <mxGraphModel dx="1430" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1450" pageHeight="850" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tech_cards" value="tech_cards" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="50" width="210" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="tech_cards.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="tech_cards">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="tech_cards.product_id" value="FK  product_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="tech_cards">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="users" value="users" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="220" width="210" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="users.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="users">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="users.role_id" value="FK  role_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="users">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="users.department_id" value="FK  department_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="users">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="equipment" value="equipment" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="460" width="210" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="equipment.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="equipment">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="card_steps" value="card_steps" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="400" y="50" width="210" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="card_steps.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="card_steps">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="card_steps.card_id" value="FK  card_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="card_steps">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="card_steps.equipment_id" value="FK  equipment_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="card_steps">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches" value="batches" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="400" y="270" width="210" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.order_id" value="FK  order_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.mass_recipe_id" value="FK  mass_recipe_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.glaze_recipe_id" value="FK  glaze_recipe_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="90" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.card_id" value="FK  card_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="110" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="equipment_programs" value="equipment_programs" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="400" y="570" width="210" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="equipment_programs.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="equipment_programs">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="equipment_programs.equipment_id" value="FK  equipment_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="equipment_programs">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="step_parameters" value="step_parameters" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="770" y="50" width="210" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="step_parameters.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="step_parameters">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="step_parameters.step_id" value="FK  step_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="step_parameters">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="executions" value="executions" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="770" y="260" width="210" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="executions.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="executions">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="executions.batch_id" value="FK  batch_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="executions">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="executions.step_id" value="FK  step_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="executions">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="executions.started_by" value="FK  started_by" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="executions">
+          <mxGeometry x="0" y="90" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="executions.finished_by" value="FK  finished_by" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="executions">
+          <mxGeometry x="0" y="110" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="telemetry" value="telemetry" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="770" y="510" width="210" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="telemetry.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="telemetry">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="telemetry.equipment_id" value="FK  equipment_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="telemetry">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="telemetry.batch_id" value="FK  batch_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="telemetry">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batch_programs" value="batch_programs" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="770" y="670" width="210" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="batch_programs.batch_id" value="PK / FK  batch_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batch_programs">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batch_programs.program_id" value="PK / FK  program_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batch_programs">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="deviations" value="deviations" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="80" width="210" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="deviations.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="deviations">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="deviations.execution_id" value="FK  execution_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="deviations">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="deviations.parameter_id" value="FK  parameter_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="deviations">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="step_values" value="step_values" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="390" width="210" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="step_values.execution_id" value="PK / FK  execution_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="step_values">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="step_values.parameter_id" value="PK / FK  parameter_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="step_values">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-card_steps.card_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.571429;exitPerimeter=0;entryX=0;entryY=0.666667;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="tech_cards" target="card_steps">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="90" />
+              <mxPoint x="370" y="90" />
+              <mxPoint x="370" y="110" />
+              <mxPoint x="380" y="110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-step_parameters.step_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.444444;exitPerimeter=0;entryX=0;entryY=0.857143;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="card_steps" target="step_parameters">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="90" />
+              <mxPoint x="740" y="90" />
+              <mxPoint x="740" y="110" />
+              <mxPoint x="750" y="110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-executions.batch_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.307692;exitPerimeter=0;entryX=0;entryY=0.461538;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="batches" target="executions">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="310" />
+              <mxPoint x="740" y="310" />
+              <mxPoint x="740" y="320" />
+              <mxPoint x="750" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-deviations.parameter_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.571429;exitPerimeter=0;entryX=0;entryY=0.888889;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="step_parameters" target="deviations">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1000" y="90" />
+              <mxPoint x="1110" y="90" />
+              <mxPoint x="1110" y="160" />
+              <mxPoint x="1120" y="160" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-equipment_programs.equipment_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.800000;exitPerimeter=0;entryX=0;entryY=0.857143;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="equipment" target="equipment_programs">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="500" />
+              <mxPoint x="370" y="500" />
+              <mxPoint x="370" y="630" />
+              <mxPoint x="380" y="630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-batch_programs.program_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.571429;exitPerimeter=0;entryX=0;entryY=0.857143;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="equipment_programs" target="batch_programs">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="610" />
+              <mxPoint x="740" y="610" />
+              <mxPoint x="740" y="730" />
+              <mxPoint x="750" y="730" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-step_values.execution_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.307692;exitPerimeter=0;entryX=0;entryY=0.571429;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="executions" target="step_values">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1000" y="300" />
+              <mxPoint x="1110" y="300" />
+              <mxPoint x="1110" y="430" />
+              <mxPoint x="1120" y="430" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-deviations.execution_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.307692;exitPerimeter=0;entryX=0;entryY=0.666667;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="executions" target="deviations">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1000" y="300" />
+              <mxPoint x="1000" y="140" />
+              <mxPoint x="1120" y="140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-executions.step_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.444444;exitPerimeter=0;entryX=0;entryY=0.615385;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="card_steps" target="executions">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="90" />
+              <mxPoint x="630" y="340" />
+              <mxPoint x="750" y="340" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-telemetry.batch_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.307692;exitPerimeter=0;entryX=0;entryY=0.888889;entryPerimeter=0;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="batches" target="telemetry">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="310" />
+              <mxPoint x="640" y="310" />
+              <mxPoint x="640" y="590" />
+              <mxPoint x="750" y="590" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-step_values.parameter_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.571429;exitPerimeter=0;entryX=0;entryY=0.857143;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="step_parameters" target="step_values">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1000" y="90" />
+              <mxPoint x="1000" y="130" />
+              <mxPoint x="990" y="130" />
+              <mxPoint x="990" y="450" />
+              <mxPoint x="1120" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-executions.finished_by" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.444444;exitPerimeter=0;entryX=0;entryY=0.923077;entryPerimeter=0;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="users" target="executions">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="260" />
+              <mxPoint x="620" y="260" />
+              <mxPoint x="620" y="380" />
+              <mxPoint x="750" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-executions.started_by" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.444444;exitPerimeter=0;entryX=0;entryY=0.769231;entryPerimeter=0;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="users" target="executions">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="260" />
+              <mxPoint x="290" y="250" />
+              <mxPoint x="730" y="250" />
+              <mxPoint x="730" y="360" />
+              <mxPoint x="750" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-card_steps.equipment_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.800000;exitPerimeter=0;entryX=0;entryY=0.888889;entryPerimeter=0;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="equipment" target="card_steps">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="500" />
+              <mxPoint x="290" y="270" />
+              <mxPoint x="280" y="270" />
+              <mxPoint x="280" y="130" />
+              <mxPoint x="380" y="130" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-telemetry.equipment_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.800000;exitPerimeter=0;entryX=0;entryY=0.666667;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="equipment" target="telemetry">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="500" />
+              <mxPoint x="290" y="560" />
+              <mxPoint x="740" y="560" />
+              <mxPoint x="740" y="570" />
+              <mxPoint x="750" y="570" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-batch_programs.batch_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=0;exitY=0.307692;exitPerimeter=0;entryX=0;entryY=0.571429;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="batches" target="batch_programs">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="380" y="310" />
+              <mxPoint x="380" y="710" />
+              <mxPoint x="750" y="710" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Лаборатория" id="page-3">
+    <mxGraphModel dx="1430" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1170" pageHeight="610" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="users" value="users" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="50" width="210" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="users.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="users">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="users.role_id" value="FK  role_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="users">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="users.department_id" value="FK  department_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="users">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches" value="batches" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="200" width="210" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.order_id" value="FK  order_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.mass_recipe_id" value="FK  mass_recipe_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.glaze_recipe_id" value="FK  glaze_recipe_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="90" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.card_id" value="FK  card_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="110" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="raw_lots" value="raw_lots" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="420" width="210" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="raw_lots.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="raw_lots">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="raw_lots.material_id" value="FK  material_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="raw_lots">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lab_tests" value="lab_tests" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="410" y="180" width="210" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="lab_tests.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="lab_tests">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lab_tests.raw_lot_id" value="FK  raw_lot_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="lab_tests">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lab_tests.batch_id" value="FK  batch_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="lab_tests">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lab_tests.analyst_id" value="FK  analyst_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="lab_tests">
+          <mxGeometry x="0" y="90" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lab_specs" value="lab_specs" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="410" y="410" width="210" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="lab_specs.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="lab_specs">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lab_decisions" value="lab_decisions" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="820" y="60" width="210" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="lab_decisions.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="lab_decisions">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lab_decisions.test_id" value="FK  test_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="lab_decisions">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lab_decisions.author_id" value="FK  author_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="lab_decisions">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lab_results" value="lab_results" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="820" y="380" width="210" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="lab_results.test_id" value="PK / FK  test_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="lab_results">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="lab_results.spec_id" value="PK / FK  spec_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="lab_results">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-lab_tests.batch_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.307692;exitPerimeter=0;entryX=0;entryY=0.727273;entryPerimeter=0;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="batches" target="lab_tests">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="240" />
+              <mxPoint x="380" y="240" />
+              <mxPoint x="380" y="260" />
+              <mxPoint x="390" y="260" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-lab_results.spec_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.800000;exitPerimeter=0;entryX=0;entryY=0.857143;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="lab_specs" target="lab_results">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="640" y="450" />
+              <mxPoint x="790" y="450" />
+              <mxPoint x="790" y="440" />
+              <mxPoint x="800" y="440" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-lab_tests.analyst_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.444444;exitPerimeter=0;entryX=0;entryY=0.909091;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="users" target="lab_tests">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="90" />
+              <mxPoint x="370" y="90" />
+              <mxPoint x="370" y="280" />
+              <mxPoint x="390" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-lab_decisions.test_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.363636;exitPerimeter=0;entryX=0;entryY=0.666667;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToOne;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="lab_tests" target="lab_decisions">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="640" y="220" />
+              <mxPoint x="790" y="220" />
+              <mxPoint x="790" y="120" />
+              <mxPoint x="800" y="120" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-lab_tests.raw_lot_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.571429;exitPerimeter=0;entryX=0;entryY=0.545455;entryPerimeter=0;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="raw_lots" target="lab_tests">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="460" />
+              <mxPoint x="400" y="460" />
+              <mxPoint x="400" y="230" />
+              <mxPoint x="380" y="230" />
+              <mxPoint x="380" y="240" />
+              <mxPoint x="390" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-lab_results.test_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.363636;exitPerimeter=0;entryX=0;entryY=0.571429;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="lab_tests" target="lab_results">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="640" y="220" />
+              <mxPoint x="640" y="420" />
+              <mxPoint x="800" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-lab_decisions.author_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.444444;exitPerimeter=0;entryX=0;entryY=0.888889;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="users" target="lab_decisions">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="90" />
+              <mxPoint x="290" y="140" />
+              <mxPoint x="800" y="140" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram name="Пользователи и события" id="page-4">
+    <mxGraphModel dx="1430" dy="860" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1280" pageHeight="720" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="departments" value="departments" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="50" width="210" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="departments.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="departments">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="roles" value="roles" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="200" width="210" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="roles.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="roles">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches" value="batches" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="370" width="210" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.order_id" value="FK  order_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.mass_recipe_id" value="FK  mass_recipe_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.glaze_recipe_id" value="FK  glaze_recipe_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="90" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="batches.card_id" value="FK  card_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="batches">
+          <mxGeometry x="0" y="110" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="executions" value="executions" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="60" y="560" width="210" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="executions.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="executions">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="executions.batch_id" value="FK  batch_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="executions">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="executions.step_id" value="FK  step_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="executions">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="executions.started_by" value="FK  started_by" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="executions">
+          <mxGeometry x="0" y="90" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="executions.finished_by" value="FK  finished_by" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="executions">
+          <mxGeometry x="0" y="110" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="users" value="users" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="420" y="110" width="210" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="users.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="users">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="users.role_id" value="FK  role_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="users">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="users.department_id" value="FK  department_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="users">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="events" value="events" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="420" y="430" width="210" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="events.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="events">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="events.batch_id" value="FK  batch_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="events">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="events.user_id" value="FK  user_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="events">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sessions" value="sessions" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="860" y="70" width="210" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="sessions.token" value="PK  token" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="sessions">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="sessions.user_id" value="FK  user_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="sessions">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="incidents" value="incidents" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="860" y="250" width="210" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="incidents.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="incidents">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="incidents.batch_id" value="FK  batch_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="incidents">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="incidents.execution_id" value="FK  execution_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="incidents">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="incidents.author_id" value="FK  author_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="incidents">
+          <mxGeometry x="0" y="90" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="incidents.resolved_by" value="FK  resolved_by" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="incidents">
+          <mxGeometry x="0" y="110" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="notifications" value="notifications" style="swimlane;horizontal=1;startSize=30;rounded=0;collapsible=0;strokeColor=#000000;fillColor=#ffffff;swimlaneFillColor=#ffffff;fontColor=#000000;fontFamily=Arial;fontSize=14;fontStyle=1;html=0;" vertex="1" parent="1">
+          <mxGeometry x="860" y="520" width="210" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="notifications.id" value="PK  id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="notifications">
+          <mxGeometry x="0" y="30" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="notifications.user_id" value="FK  user_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="notifications">
+          <mxGeometry x="0" y="50" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="notifications.event_id" value="FK  event_id" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=8;fontColor=#000000;fontFamily=Arial;fontSize=12;html=0;" vertex="1" parent="notifications">
+          <mxGeometry x="0" y="70" width="209" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="fk-events.user_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=0;exitY=0.444444;exitPerimeter=0;entryX=0;entryY=0.888889;entryPerimeter=0;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="users" target="events">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="400" y="150" />
+              <mxPoint x="390" y="150" />
+              <mxPoint x="390" y="510" />
+              <mxPoint x="400" y="510" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-events.batch_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.307692;exitPerimeter=0;entryX=0;entryY=0.666667;entryPerimeter=0;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="batches" target="events">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="410" />
+              <mxPoint x="380" y="410" />
+              <mxPoint x="380" y="490" />
+              <mxPoint x="400" y="490" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-users.department_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.800000;exitPerimeter=0;entryX=0;entryY=0.888889;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="departments" target="users">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="90" />
+              <mxPoint x="380" y="90" />
+              <mxPoint x="380" y="190" />
+              <mxPoint x="400" y="190" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-users.role_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.800000;exitPerimeter=0;entryX=0;entryY=0.666667;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="roles" target="users">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="240" />
+              <mxPoint x="370" y="240" />
+              <mxPoint x="370" y="170" />
+              <mxPoint x="400" y="170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-sessions.user_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.444444;exitPerimeter=0;entryX=0;entryY=0.857143;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="users" target="sessions">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="150" />
+              <mxPoint x="830" y="150" />
+              <mxPoint x="830" y="130" />
+              <mxPoint x="840" y="130" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-notifications.event_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.444444;exitPerimeter=0;entryX=0;entryY=0.888889;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="events" target="notifications">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="470" />
+              <mxPoint x="830" y="470" />
+              <mxPoint x="830" y="600" />
+              <mxPoint x="840" y="600" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-incidents.author_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.444444;exitPerimeter=0;entryX=0;entryY=0.769231;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="users" target="incidents">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="150" />
+              <mxPoint x="650" y="350" />
+              <mxPoint x="840" y="350" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-incidents.resolved_by" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.444444;exitPerimeter=0;entryX=0;entryY=0.923077;entryPerimeter=0;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="users" target="incidents">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="150" />
+              <mxPoint x="650" y="140" />
+              <mxPoint x="640" y="140" />
+              <mxPoint x="640" y="370" />
+              <mxPoint x="840" y="370" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-notifications.user_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.444444;exitPerimeter=0;entryX=0;entryY=0.666667;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="users" target="notifications">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="650" y="150" />
+              <mxPoint x="660" y="150" />
+              <mxPoint x="660" y="580" />
+              <mxPoint x="840" y="580" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-incidents.batch_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.307692;exitPerimeter=0;entryX=0;entryY=0.461538;entryPerimeter=0;startArrow=ERmandOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="batches" target="incidents">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="410" />
+              <mxPoint x="290" y="310" />
+              <mxPoint x="840" y="310" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="fk-incidents.execution_id" style="edgeStyle=none;rounded=0;html=1;strokeColor=#000000;strokeWidth=1;exitX=1;exitY=0.307692;exitPerimeter=0;entryX=0;entryY=0.615385;entryPerimeter=0;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startSize=13;endSize=13;startFill=0;endFill=0;" edge="1" parent="1" source="executions" target="incidents">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="600" />
+              <mxPoint x="410" y="600" />
+              <mxPoint x="410" y="330" />
+              <mxPoint x="840" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
