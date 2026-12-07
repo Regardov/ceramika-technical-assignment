@@ -1,0 +1,6 @@
+fastapi>=0.121,<1
+sqlmodel>=0.0.24,<0.1
+SQLAlchemy>=2.0.38,<2.1
+psycopg[binary]>=3.2,<4
+alembic>=1.14,<2
+uvicorn>=0.34,<1
