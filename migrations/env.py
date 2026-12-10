@@ -6,15 +6,13 @@ from alembic import context
 from sqlalchemy import create_engine, pool
 from sqlmodel import SQLModel
 
-from app import models
-from app.config import database_url
+from app.main import database_url
 
 if context.config.config_file_name:
     fileConfig(context.config.config_file_name)
 
-# Loading the model package registers its tables on SQLModel.metadata.
+# The backend registers all table definitions on SQLModel.metadata.
 target_metadata = SQLModel.metadata
-assert models.TABLE_MODELS
 
 
 def run_migrations_offline():

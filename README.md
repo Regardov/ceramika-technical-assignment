@@ -30,7 +30,7 @@ if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 Для демонстрации на пустой базе задайте в `.env` общий учебный пароль `DEMO_PASSWORD` длиной от 8 символов и выполните загрузчик.
 
 ```powershell
-.\.venv\Scripts\python.exe -m app.seed
+.\.venv\Scripts\python.exe -m app.main seed
 ```
 
 Переменные, заданные в текущем окружении, имеют приоритет над `.env`. В Git хранится шаблон `.env.example`. Локальный `.env` с паролями и папка `.venv` исключены через `.gitignore`.
@@ -59,19 +59,13 @@ if (-not (Test-Path .env)) { Copy-Item .env.example .env }
 
 ```text
 app/
-  api/                 Маршруты FastAPI, входные схемы и общие ответы
-  models/              Таблицы SQLModel по предметным областям
-  services/            Технологические, производственные и лабораторные операции
-  config.py            Настройка подключения к PostgreSQL
-  database.py          Транзакции и доступ к данным через SQLAlchemy
-  main.py              Приложение FastAPI
-  seed.py              Команда загрузки демоданных
+  main.py              Бэкенд FastAPI, модели, бизнес-логика и команды запуска
 migrations/
   env.py               Конфигурация Alembic
   versions/            Создание схемы и установка правил
   sql/                 SQL установки и отката триггеров
 docs/
-  database.md          Модель данных, ERD и правила целостности
+  diagrams/            Редактируемые диаграммы draw.io
 ```
 
 ## API
@@ -99,4 +93,4 @@ docs/
 
 Ревизия `0001` создаёт таблицы, ключи и индексы. Ревизия `0002` устанавливает триггеры PostgreSQL. Для проверки согласованности моделей со схемой используйте `python -m alembic check`. Откат `python -m alembic downgrade base` удаляет таблицы и их содержимое, поэтому цикл отката проверяется на отдельной учебной базе.
 
-[ERD в нотации Crow’s Foot и ограничения БД](docs/database.md)
+[ERD в нотации Crow’s Foot](docs/diagrams/ceramika-erd.drawio) · [Диаграмма прецедентов](docs/diagrams/ceramika-use-cases.drawio)

@@ -8,7 +8,7 @@ if not exist "%PYTHON%" (
     exit /b 1
 )
 set "PYTHONUTF8=1"
-"%PYTHON%" -m app.launcher
+"%PYTHON%" -m app.main serve
 if errorlevel 1 (
     pause
     exit /b 1
